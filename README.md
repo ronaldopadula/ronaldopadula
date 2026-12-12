@@ -6,12 +6,12 @@ Atuo nas áreas de **Administração**, **Finanças** e **Ciência de Dados**.
 
 ## Temas de interesse
 
-Contabilidade 
-Orçamento
-Finanças
-Governança
-Ciência de Dados
-Estatística
+Contabilidade, 
+Orçamento, 
+Finanças, 
+Governança, 
+Ciência de Dados, 
+Estatística.
 
 ## Projeto em destaque
 
