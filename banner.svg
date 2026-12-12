@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-label="Ronaldo Padula de Oliveira: administração, finanças e ciência de dados">
+  <rect width="1000" height="240" rx="16" fill="#1F4E79"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#FFFFFF">
+    <text x="48" y="100" font-size="38" font-weight="700">Ronaldo Padula de Oliveira</text>
+    <text x="48" y="145" font-size="22">Administração · Finanças · Ciência de Dados</text>
+    <text x="48" y="190" font-size="17" fill="#BFD4EA">Maricá, RJ</text>
+  </g>
+  <g fill="#FFFFFF">
+    <rect x="760" y="150" width="34" height="45" rx="4" opacity="0.45"/>
+    <rect x="808" y="120" width="34" height="75" rx="4" opacity="0.65"/>
+    <rect x="856" y="90" width="34" height="105" rx="4" opacity="0.85"/>
+    <rect x="904" y="55" width="34" height="140" rx="4"/>
+  </g>
+</svg>
